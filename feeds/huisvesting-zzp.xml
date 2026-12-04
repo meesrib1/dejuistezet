@@ -1,38 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:zet="https://dejuistezet.nl/feeds/ns">
   <channel>
-    <title>ZET: Huisvesting en facilitair (zzp)</title>
+    <title>ZET: Huisvesting (zzp)</title>
     <link>https://dejuistezet.nl/opdrachten/</link>
     <atom:link href="https://dejuistezet.nl/feeds/huisvesting-zzp.xml" rel="self" type="application/rss+xml"/>
-    <description>Nieuwe zzp-opdrachten in huisvesting en facilitair.</description>
+    <description>Nieuwe zzp-opdrachten in huisvesting.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:35:32 +0000</lastBuildDate>
-    <item>
-      <title>Adviseur maatschappelijke accommodaties en wijkvoorzieningen bij Gemeente Hengelo</title>
-      <link>https://dejuistezet.nl/opdrachten/adviseur-maatschappelijke-accommodaties-en-wijkvoorzieningen-gemeente-hengelo/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/adviseur-maatschappelijke-accommodaties-en-wijkvoorzieningen-gemeente-hengelo/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Gemeente Hengelo</strong><br>Hengelo (Overijssel), hybride · 36 uur · Zzp of loondienst<br>Start: 14 december 2026<br>Reageer uiterlijk 7 december 2026</p><p>Adviseur die in Hengelo afgebakende vraagstukken rond wijkcentra en maatschappelijke accommodaties tot een concreet, overdraagbaar resultaat brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/adviseur-maatschappelijke-accommodaties-en-wijkvoorzieningen-gemeente-hengelo/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Adviseur maatschappelijke accommodaties en wijkvoorzieningen</zet:titel><zet:organisatie>Gemeente Hengelo</zet:organisatie><zet:locatie>Hengelo (Overijssel), hybride</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>14 december 2026</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-12-02</zet:datum><zet:samenvatting>Adviseur die in Hengelo afgebakende vraagstukken rond wijkcentra en maatschappelijke accommodaties tot een concreet, overdraagbaar resultaat brengt.</zet:samenvatting><zet:vakgebieden>huisvesting</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider huisvesting aandachtsgroepen bij Groene Metropoolregio Arnhem-Nijmegen</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Groene Metropoolregio Arnhem-Nijmegen</strong><br>Regio Arnhem-Nijmegen (Gelderland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider huisvesting aandachtsgroepen</zet:titel><zet:organisatie>Groene Metropoolregio Arnhem-Nijmegen</zet:organisatie><zet:locatie>Regio Arnhem-Nijmegen (Gelderland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</zet:samenvatting><zet:vakgebieden>projectleiding,huisvesting</zet:vakgebieden>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 08:17:02 +0000</lastBuildDate>
     <item>
       <title>Installatietechnisch adviseur huisvesting bij Universiteit van Amsterdam</title>
       <link>https://dejuistezet.nl/opdrachten/installatietechnisch-adviseur-huisvesting-universiteit-van-amsterdam/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/installatietechnisch-adviseur-huisvesting-universiteit-van-amsterdam/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Technisch beheer en onderhoud</category><category>Huisvesting en facilitair</category>
+      <category>Installatietechniek</category><category>Huisvesting</category>
       <description><![CDATA[<p><strong>Universiteit van Amsterdam</strong><br>Amsterdam (Noord-Holland), hybride · 32 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Senior adviseur installatietechniek die de afdeling Huisvesting adviseert over groot onderhoud en renovaties en zelf projecten aanstuurt.</p><p><a href="https://dejuistezet.nl/opdrachten/installatietechnisch-adviseur-huisvesting-universiteit-van-amsterdam/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Installatietechnisch adviseur huisvesting</zet:titel><zet:organisatie>Universiteit van Amsterdam</zet:organisatie><zet:locatie>Amsterdam (Noord-Holland), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Senior adviseur installatietechniek die de afdeling Huisvesting adviseert over groot onderhoud en renovaties en zelf projecten aanstuurt.</zet:samenvatting><zet:vakgebieden>technisch,huisvesting</zet:vakgebieden>
+      <zet:titel>Installatietechnisch adviseur huisvesting</zet:titel><zet:organisatie>Universiteit van Amsterdam</zet:organisatie><zet:locatie>Amsterdam (Noord-Holland), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Senior adviseur installatietechniek die de afdeling Huisvesting adviseert over groot onderhoud en renovaties en zelf projecten aanstuurt.</zet:samenvatting><zet:vakgebieden>installatie,huisvesting</zet:vakgebieden>
     </item>
   </channel>
 </rss>

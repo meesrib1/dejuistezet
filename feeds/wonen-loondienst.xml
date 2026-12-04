@@ -1,155 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:zet="https://dejuistezet.nl/feeds/ns">
   <channel>
-    <title>ZET: Wonen, woningbouw en beleid (loondienst)</title>
+    <title>ZET: Woonbeleid en volkshuisvesting (loondienst)</title>
     <link>https://dejuistezet.nl/opdrachten/</link>
     <atom:link href="https://dejuistezet.nl/feeds/wonen-loondienst.xml" rel="self" type="application/rss+xml"/>
-    <description>Nieuwe opdrachten in loondienst in wonen, woningbouw en beleid.</description>
+    <description>Nieuwe opdrachten in loondienst in woonbeleid en volkshuisvesting.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:35:32 +0000</lastBuildDate>
-    <item>
-      <title>Aanjager woningbouwprojecten bij Gemeente Oldambt</title>
-      <link>https://dejuistezet.nl/opdrachten/aanjager-woningbouwprojecten-gemeente-oldambt/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/aanjager-woningbouwprojecten-gemeente-oldambt/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Oldambt</strong><br>Winschoten (Groningen), hybride · 24 uur · Zzp of loondienst<br>Start: 28 januari 2027<br>Reageer uiterlijk 11 december 2026</p><p>Aanjager die in Oldambt vastgelopen woningbouwprojecten weer in beweging brengt en een aanpak voor de realisatiestimulans uitwerkt.</p><p><a href="https://dejuistezet.nl/opdrachten/aanjager-woningbouwprojecten-gemeente-oldambt/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Aanjager woningbouwprojecten</zet:titel><zet:organisatie>Gemeente Oldambt</zet:organisatie><zet:locatie>Winschoten (Groningen), hybride</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>28 januari 2027</zet:start><zet:sluit>2026-12-11</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Aanjager die in Oldambt vastgelopen woningbouwprojecten weer in beweging brengt en een aanpak voor de realisatiestimulans uitwerkt.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 08:17:02 +0000</lastBuildDate>
     <item>
       <title>Interim manager vastgoed, grondzaken en wonen bij Gemeente Bergen op Zoom</title>
       <link>https://dejuistezet.nl/opdrachten/interim-manager-vastgoed-grondzaken-en-wonen-gemeente-bergen-op-zoom/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/interim-manager-vastgoed-grondzaken-en-wonen-gemeente-bergen-op-zoom/</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Grondzaken en planeconomie</category><category>Wonen, woningbouw en beleid</category>
+      <category>Asset- en portefeuillemanagement</category><category>Grondzaken en planeconomie</category><category>Woonbeleid en volkshuisvesting</category>
       <description><![CDATA[<p><strong>Gemeente Bergen op Zoom</strong><br>Bergen op Zoom (Noord-Brabant) · 32 uur · Loondienst (detachering)<br>Start: 4 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Interim afdelingsmanager voor vastgoed, grondzaken en wonen in Bergen op Zoom: integraal leidinggeven en de afdeling verder ontwikkelen.</p><p><a href="https://dejuistezet.nl/opdrachten/interim-manager-vastgoed-grondzaken-en-wonen-gemeente-bergen-op-zoom/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Interim manager vastgoed, grondzaken en wonen</zet:titel><zet:organisatie>Gemeente Bergen op Zoom</zet:organisatie><zet:locatie>Bergen op Zoom (Noord-Brabant)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Interim afdelingsmanager voor vastgoed, grondzaken en wonen in Bergen op Zoom: integraal leidinggeven en de afdeling verder ontwikkelen.</zet:samenvatting><zet:vakgebieden>grondzaken,wonen</zet:vakgebieden>
+      <zet:titel>Interim manager vastgoed, grondzaken en wonen</zet:titel><zet:organisatie>Gemeente Bergen op Zoom</zet:organisatie><zet:locatie>Bergen op Zoom (Noord-Brabant)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Interim afdelingsmanager voor vastgoed, grondzaken en wonen in Bergen op Zoom: integraal leidinggeven en de afdeling verder ontwikkelen.</zet:samenvatting><zet:vakgebieden>asset,grondzaken,wonen</zet:vakgebieden>
     </item>
     <item>
       <title>Senior adviseur wonen en woningbouwprogrammering bij Gemeente in Zuid-Holland</title>
       <link>https://dejuistezet.nl/opdrachten/senior-adviseur-wonen-en-woningbouwprogrammering-gemeente-in-zuid-holland/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-adviseur-wonen-en-woningbouwprogrammering-gemeente-in-zuid-holland/</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
+      <category>Woonbeleid en volkshuisvesting</category><category>Woningbouwregie en versnelling</category>
       <description><![CDATA[<p><strong>Gemeente in Zuid-Holland</strong><br>Zuid-Holland, hybride · 24 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Senior adviseur wonen voor een gemeente in Zuid-Holland: woonbeleid ontwikkelen, woningbouwprogrammering regisseren en bestuur adviseren.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-adviseur-wonen-en-woningbouwprogrammering-gemeente-in-zuid-holland/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior adviseur wonen en woningbouwprogrammering</zet:titel><zet:organisatie>Gemeente in Zuid-Holland</zet:organisatie><zet:locatie>Zuid-Holland, hybride</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Senior adviseur wonen voor een gemeente in Zuid-Holland: woonbeleid ontwikkelen, woningbouwprogrammering regisseren en bestuur adviseren.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
+      <zet:titel>Senior adviseur wonen en woningbouwprogrammering</zet:titel><zet:organisatie>Gemeente in Zuid-Holland</zet:organisatie><zet:locatie>Zuid-Holland, hybride</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Senior adviseur wonen voor een gemeente in Zuid-Holland: woonbeleid ontwikkelen, woningbouwprogrammering regisseren en bestuur adviseren.</zet:samenvatting><zet:vakgebieden>wonen,woningbouw</zet:vakgebieden>
     </item>
     <item>
       <title>Beleidsadviseur wonen en huisvesting arbeidsmigranten bij Gemeente Culemborg</title>
       <link>https://dejuistezet.nl/opdrachten/beleidsadviseur-wonen-en-huisvesting-arbeidsmigranten-gemeente-culemborg/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/beleidsadviseur-wonen-en-huisvesting-arbeidsmigranten-gemeente-culemborg/</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category><category>Wonen, woningbouw en beleid</category>
+      <category>Woonbeleid en volkshuisvesting</category>
       <description><![CDATA[<p><strong>Gemeente Culemborg</strong><br>Culemborg (Gelderland), hybride · 28 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Beleidsadviseur wonen voor Culemborg: woonbeleid, prestatieafspraken, huisvesting van arbeidsmigranten en de uitvoeringsagenda wonen.</p><p><a href="https://dejuistezet.nl/opdrachten/beleidsadviseur-wonen-en-huisvesting-arbeidsmigranten-gemeente-culemborg/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Beleidsadviseur wonen en huisvesting arbeidsmigranten</zet:titel><zet:organisatie>Gemeente Culemborg</zet:organisatie><zet:locatie>Culemborg (Gelderland), hybride</zet:locatie><zet:uren>28</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Beleidsadviseur wonen voor Culemborg: woonbeleid, prestatieafspraken, huisvesting van arbeidsmigranten en de uitvoeringsagenda wonen.</zet:samenvatting><zet:vakgebieden>huisvesting,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Beleidsadviseur onderwijshuisvesting bij Gemeente Vijfheerenlanden</title>
-      <link>https://dejuistezet.nl/opdrachten/beleidsadviseur-onderwijshuisvesting-gemeente-vijfheerenlanden/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/beleidsadviseur-onderwijshuisvesting-gemeente-vijfheerenlanden/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Vijfheerenlanden</strong><br>Vianen (Utrecht) · 16 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 8 december 2026</p><p>Twee beleidsadviseurs onderwijshuisvesting voor Vijfheerenlanden, elk 16 uur: huisvestingsplan, kredietaanvragen en renovatie en uitbreiding van scholen.</p><p><a href="https://dejuistezet.nl/opdrachten/beleidsadviseur-onderwijshuisvesting-gemeente-vijfheerenlanden/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Beleidsadviseur onderwijshuisvesting</zet:titel><zet:organisatie>Gemeente Vijfheerenlanden</zet:organisatie><zet:locatie>Vianen (Utrecht)</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-08</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Twee beleidsadviseurs onderwijshuisvesting voor Vijfheerenlanden, elk 16 uur: huisvestingsplan, kredietaanvragen en renovatie en uitbreiding van scholen.</zet:samenvatting><zet:vakgebieden>huisvesting,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Senior adviseur stedelijk water en riolering bij Samenwerkingsorganisatie De Wolden Hoogeveen</title>
-      <link>https://dejuistezet.nl/opdrachten/senior-adviseur-stedelijk-water-en-riolering-samenwerkingsorganisatie-de-wolden-hoogeveen/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-adviseur-stedelijk-water-en-riolering-samenwerkingsorganisatie-de-wolden-hoogeveen/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category><category>Openbare ruimte en civiele techniek bij gemeenten</category>
-      <description><![CDATA[<p><strong>Samenwerkingsorganisatie De Wolden Hoogeveen</strong><br>Hoogeveen (Drenthe) · 36 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Adviseur op tactisch en strategisch niveau voor stedelijk water, riolering en klimaatadaptatie in de gemeenten De Wolden en Hoogeveen.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-adviseur-stedelijk-water-en-riolering-samenwerkingsorganisatie-de-wolden-hoogeveen/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior adviseur stedelijk water en riolering</zet:titel><zet:organisatie>Samenwerkingsorganisatie De Wolden Hoogeveen</zet:organisatie><zet:locatie>Hoogeveen (Drenthe)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Adviseur op tactisch en strategisch niveau voor stedelijk water, riolering en klimaatadaptatie in de gemeenten De Wolden en Hoogeveen.</zet:samenvatting><zet:vakgebieden>wonen,openbare-ruimte</zet:vakgebieden>
+      <zet:titel>Beleidsadviseur wonen en huisvesting arbeidsmigranten</zet:titel><zet:organisatie>Gemeente Culemborg</zet:organisatie><zet:locatie>Culemborg (Gelderland), hybride</zet:locatie><zet:uren>28</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Beleidsadviseur wonen voor Culemborg: woonbeleid, prestatieafspraken, huisvesting van arbeidsmigranten en de uitvoeringsagenda wonen.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
     </item>
     <item>
       <title>Interim senior beleidsadviseur wonen bij Gemeente Schiedam</title>
       <link>https://dejuistezet.nl/opdrachten/interim-senior-beleidsadviseur-wonen-gemeente-schiedam/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/interim-senior-beleidsadviseur-wonen-gemeente-schiedam/</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
+      <category>Woonbeleid en volkshuisvesting</category>
       <description><![CDATA[<p><strong>Gemeente Schiedam</strong><br>Schiedam (Zuid-Holland) · 32 tot 36 uur · Loondienst (detachering)<br>Start: 17 december 2026<br>Reageer uiterlijk 4 december 2026</p><p>Senior beleidsadviseur wonen voor Schiedam, met het zwaartepunt op wonen en zorg en de huisvesting van aandachtsgroepen.</p><p><a href="https://dejuistezet.nl/opdrachten/interim-senior-beleidsadviseur-wonen-gemeente-schiedam/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Interim senior beleidsadviseur wonen</zet:titel><zet:organisatie>Gemeente Schiedam</zet:organisatie><zet:locatie>Schiedam (Zuid-Holland)</zet:locatie><zet:uren>32 tot 36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>17 december 2026</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Senior beleidsadviseur wonen voor Schiedam, met het zwaartepunt op wonen en zorg en de huisvesting van aandachtsgroepen.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
     </item>
     <item>
-      <title>Programmamanager gemeentelijk vastgoed bij Gemeente Eemsdelta</title>
-      <link>https://dejuistezet.nl/opdrachten/programmamanager-gemeentelijk-vastgoed-gemeente-eemsdelta/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/programmamanager-gemeentelijk-vastgoed-gemeente-eemsdelta/</guid>
+      <title>Projectleider huisvesting aandachtsgroepen bij Groene Metropoolregio Arnhem-Nijmegen</title>
+      <link>https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Eemsdelta</strong><br>Delfzijl (Groningen) · 24 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Programmamanager die in Eemsdelta het vastgoedprogramma afrondt en de financiële sturing, processen en het dashboard in de organisatie borgt.</p><p><a href="https://dejuistezet.nl/opdrachten/programmamanager-gemeentelijk-vastgoed-gemeente-eemsdelta/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Programmamanager gemeentelijk vastgoed</zet:titel><zet:organisatie>Gemeente Eemsdelta</zet:organisatie><zet:locatie>Delfzijl (Groningen)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Programmamanager die in Eemsdelta het vastgoedprogramma afrondt en de financiële sturing, processen en het dashboard in de organisatie borgt.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider binnenstedelijke woningbouw (2 posities) bij Gemeente Eemsdelta</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Eemsdelta</strong><br>Delfzijl (Groningen) · 24 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider binnenstedelijke woningbouw (2 posities)</zet:titel><zet:organisatie>Gemeente Eemsdelta</zet:organisatie><zet:locatie>Delfzijl (Groningen)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider gebiedsontwikkeling werken en wonen bij Gemeente Oost Gelre</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Oost Gelre</strong><br>Lichtenvoorde (Gelderland) · 36 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider gebiedsontwikkeling werken en wonen</zet:titel><zet:organisatie>Gemeente Oost Gelre</zet:organisatie><zet:locatie>Lichtenvoorde (Gelderland)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Onafhankelijk voorzitter versnellingstafel woningbouw bij Regio Holland Rijnland</title>
-      <link>https://dejuistezet.nl/opdrachten/onafhankelijk-voorzitter-versnellingstafel-woningbouw-regio-holland-rijnland/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/onafhankelijk-voorzitter-versnellingstafel-woningbouw-regio-holland-rijnland/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Regio Holland Rijnland</strong><br>Leiden (Zuid-Holland), hybride · 8 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Onafhankelijk voorzitter die vastgelopen woningbouwprojecten in de regio Holland Rijnland weer in beweging brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/onafhankelijk-voorzitter-versnellingstafel-woningbouw-regio-holland-rijnland/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Onafhankelijk voorzitter versnellingstafel woningbouw</zet:titel><zet:organisatie>Regio Holland Rijnland</zet:organisatie><zet:locatie>Leiden (Zuid-Holland), hybride</zet:locatie><zet:uren>8</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Onafhankelijk voorzitter die vastgelopen woningbouwprojecten in de regio Holland Rijnland weer in beweging brengt.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Ontwerpmanager parkeergarage en woningbouw Morspoortterrein bij Gemeente Leiden</title>
-      <link>https://dejuistezet.nl/opdrachten/ontwerpmanager-parkeergarage-en-woningbouw-morspoortterrein-gemeente-leiden/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/ontwerpmanager-parkeergarage-en-woningbouw-morspoortterrein-gemeente-leiden/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Leiden</strong><br>Leiden (Zuid-Holland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 14 december 2026</p><p>Ontwerpmanager die in Leiden de ondergrondse parkeergarage en de woningbouw op het Morspoortterrein naar aanbesteding en contract brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/ontwerpmanager-parkeergarage-en-woningbouw-morspoortterrein-gemeente-leiden/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Ontwerpmanager parkeergarage en woningbouw Morspoortterrein</zet:titel><zet:organisatie>Gemeente Leiden</zet:organisatie><zet:locatie>Leiden (Zuid-Holland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-14</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Ontwerpmanager die in Leiden de ondergrondse parkeergarage en de woningbouw op het Morspoortterrein naar aanbesteding en contract brengt.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Strategisch adviseur woningbouw expertisecentrum bij VNG</title>
-      <link>https://dejuistezet.nl/opdrachten/strategisch-adviseur-woningbouw-expertisecentrum-vng/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/strategisch-adviseur-woningbouw-expertisecentrum-vng/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>VNG</strong><br>Den Haag (Zuid-Holland) · 32 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 8 december 2026</p><p>Strategisch adviseur die bij het landelijke expertisecentrum voor woningbouw kennis over versnelling bundelt en gemeenten helpt die toe te passen.</p><p><a href="https://dejuistezet.nl/opdrachten/strategisch-adviseur-woningbouw-expertisecentrum-vng/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Strategisch adviseur woningbouw expertisecentrum</zet:titel><zet:organisatie>VNG</zet:organisatie><zet:locatie>Den Haag (Zuid-Holland)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-08</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Strategisch adviseur die bij het landelijke expertisecentrum voor woningbouw kennis over versnelling bundelt en gemeenten helpt die toe te passen.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Medior adviseur woningbouw expertisecentrum bij VNG</title>
-      <link>https://dejuistezet.nl/opdrachten/medior-adviseur-woningbouw-expertisecentrum-vng/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/medior-adviseur-woningbouw-expertisecentrum-vng/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>VNG</strong><br>Den Haag (Zuid-Holland) · 32 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 7 december 2026</p><p>Medior adviseur die bij het landelijke expertisecentrum voor woningbouw webinars, workshops en communities voor gemeenten organiseert.</p><p><a href="https://dejuistezet.nl/opdrachten/medior-adviseur-woningbouw-expertisecentrum-vng/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Medior adviseur woningbouw expertisecentrum</zet:titel><zet:organisatie>VNG</zet:organisatie><zet:locatie>Den Haag (Zuid-Holland)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Medior adviseur die bij het landelijke expertisecentrum voor woningbouw webinars, workshops en communities voor gemeenten organiseert.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
+      <category>Woonbeleid en volkshuisvesting</category>
+      <description><![CDATA[<p><strong>Groene Metropoolregio Arnhem-Nijmegen</strong><br>Regio Arnhem-Nijmegen (Gelderland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Projectleider huisvesting aandachtsgroepen</zet:titel><zet:organisatie>Groene Metropoolregio Arnhem-Nijmegen</zet:organisatie><zet:locatie>Regio Arnhem-Nijmegen (Gelderland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
     </item>
     <item>
       <title>Beleidsregisseur wonen bij Gemeente Ede</title>
       <link>https://dejuistezet.nl/opdrachten/beleidsregisseur-wonen-gemeente-ede/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/beleidsregisseur-wonen-gemeente-ede/</guid>
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Wonen, woningbouw en beleid</category>
+      <category>Woonbeleid en volkshuisvesting</category>
       <description><![CDATA[<p><strong>Gemeente Ede</strong><br>Ede (Gelderland) · 32 tot 36 uur · Loondienst (detachering)<br>Start: 7 december 2026<br>Reageer uiterlijk 4 december 2026</p><p>Beleidsregisseur die in Ede de strategische woonopgaven regisseert, de vakgroep Wonen inhoudelijk aanstuurt en het bestuur adviseert.</p><p><a href="https://dejuistezet.nl/opdrachten/beleidsregisseur-wonen-gemeente-ede/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Beleidsregisseur wonen</zet:titel><zet:organisatie>Gemeente Ede</zet:organisatie><zet:locatie>Ede (Gelderland)</zet:locatie><zet:uren>32 tot 36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>7 december 2026</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Beleidsregisseur die in Ede de strategische woonopgaven regisseert, de vakgroep Wonen inhoudelijk aanstuurt en het bestuur adviseert.</zet:samenvatting><zet:vakgebieden>wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Senior programmamanager maatschappelijk vastgoed en accommodaties bij Gemeente Lochem</title>
-      <link>https://dejuistezet.nl/opdrachten/senior-programmamanager-maatschappelijk-vastgoed-en-accommodaties-gemeente-lochem/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-programmamanager-maatschappelijk-vastgoed-en-accommodaties-gemeente-lochem/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Asset- en portefeuillemanagement</category><category>Huisvesting en facilitair</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Lochem</strong><br>Lochem (Gelderland), hybride · 24 uur · Loondienst (detachering)<br>Start: 4 december 2026<br>Reageer uiterlijk 3 december 2026</p><p>Senior programmamanager die in Lochem als gedelegeerd opdrachtgever lopende projecten rond maatschappelijk vastgoed en accommodaties op koers houdt.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-programmamanager-maatschappelijk-vastgoed-en-accommodaties-gemeente-lochem/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior programmamanager maatschappelijk vastgoed en accommodaties</zet:titel><zet:organisatie>Gemeente Lochem</zet:organisatie><zet:locatie>Lochem (Gelderland), hybride</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>4 december 2026</zet:start><zet:sluit>2026-12-03</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Senior programmamanager die in Lochem als gedelegeerd opdrachtgever lopende projecten rond maatschappelijk vastgoed en accommodaties op koers houdt.</zet:samenvatting><zet:vakgebieden>asset,huisvesting,wonen</zet:vakgebieden>
     </item>
   </channel>
 </rss>

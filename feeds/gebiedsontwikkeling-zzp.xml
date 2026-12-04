@@ -1,74 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:zet="https://dejuistezet.nl/feeds/ns">
   <channel>
-    <title>ZET: Gebieds- en projectontwikkeling (zzp)</title>
+    <title>ZET: Gebiedsontwikkeling (zzp)</title>
     <link>https://dejuistezet.nl/opdrachten/</link>
     <atom:link href="https://dejuistezet.nl/feeds/gebiedsontwikkeling-zzp.xml" rel="self" type="application/rss+xml"/>
-    <description>Nieuwe zzp-opdrachten in gebieds- en projectontwikkeling.</description>
+    <description>Nieuwe zzp-opdrachten in gebiedsontwikkeling.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:35:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:17:02 +0000</lastBuildDate>
+    <item>
+      <title>Projectleider uitbreiding bedrijventerrein Oudeschild bij Gemeente Texel</title>
+      <link>https://dejuistezet.nl/opdrachten/projectleider-uitbreiding-bedrijventerrein-oudeschild-gemeente-texel/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-uitbreiding-bedrijventerrein-oudeschild-gemeente-texel/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Gebiedsontwikkeling</category>
+      <description><![CDATA[<p><strong>Gemeente Texel</strong><br>Den Burg (Noord-Holland) · 12 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 14 december 2026</p><p>Projectleider voor de uitbreiding van bedrijventerrein Oudeschild op Texel: grondexploitatie, kavelverkoop, ruimtelijke procedures en bouwrijp maken.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-uitbreiding-bedrijventerrein-oudeschild-gemeente-texel/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Projectleider uitbreiding bedrijventerrein Oudeschild</zet:titel><zet:organisatie>Gemeente Texel</zet:organisatie><zet:locatie>Den Burg (Noord-Holland)</zet:locatie><zet:uren>12</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-14</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Projectleider voor de uitbreiding van bedrijventerrein Oudeschild op Texel: grondexploitatie, kavelverkoop, ruimtelijke procedures en bouwrijp maken.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling</zet:vakgebieden>
+    </item>
     <item>
       <title>Financieel adviseur ruimtelijke ontwikkeling en grondexploitaties bij Gemeente Aa en Hunze</title>
       <link>https://dejuistezet.nl/opdrachten/financieel-adviseur-ruimtelijke-ontwikkeling-en-grondexploitaties-gemeente-aa-en-hunze/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/financieel-adviseur-ruimtelijke-ontwikkeling-en-grondexploitaties-gemeente-aa-en-hunze/</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Gebieds- en projectontwikkeling</category><category>Grondzaken en planeconomie</category>
+      <category>Gebiedsontwikkeling</category><category>Ruimtelijke ordening en planologie</category><category>Grondzaken en planeconomie</category>
       <description><![CDATA[<p><strong>Gemeente Aa en Hunze</strong><br>Gieten (Drenthe), hybride · 32 uur · Zzp of loondienst<br>Start: 5 januari 2027<br>Reageer uiterlijk 7 december 2026</p><p>Financieel adviseur voor ruimtelijke projecten in Aa en Hunze: businesscases, grondexploitaties, kostenverhaal, subsidies en advies aan het bestuur.</p><p><a href="https://dejuistezet.nl/opdrachten/financieel-adviseur-ruimtelijke-ontwikkeling-en-grondexploitaties-gemeente-aa-en-hunze/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Financieel adviseur ruimtelijke ontwikkeling en grondexploitaties</zet:titel><zet:organisatie>Gemeente Aa en Hunze</zet:organisatie><zet:locatie>Gieten (Drenthe), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>5 januari 2027</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Financieel adviseur voor ruimtelijke projecten in Aa en Hunze: businesscases, grondexploitaties, kostenverhaal, subsidies en advies aan het bestuur.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling,grondzaken</zet:vakgebieden>
+      <zet:titel>Financieel adviseur ruimtelijke ontwikkeling en grondexploitaties</zet:titel><zet:organisatie>Gemeente Aa en Hunze</zet:organisatie><zet:locatie>Gieten (Drenthe), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>5 januari 2027</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Financieel adviseur voor ruimtelijke projecten in Aa en Hunze: businesscases, grondexploitaties, kostenverhaal, subsidies en advies aan het bestuur.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling,ruimtelijke-ordening,grondzaken</zet:vakgebieden>
+    </item>
+    <item>
+      <title>Projectleider verduurzaming en toekomst bedrijventerrein Vosdonk bij Gemeente Etten-Leur</title>
+      <link>https://dejuistezet.nl/opdrachten/projectleider-verduurzaming-en-toekomst-bedrijventerrein-vosdonk-gemeente-etten-leur/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-verduurzaming-en-toekomst-bedrijventerrein-vosdonk-gemeente-etten-leur/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Gebiedsontwikkeling</category><category>Verduurzaming vastgoed</category>
+      <description><![CDATA[<p><strong>Gemeente Etten-Leur</strong><br>Etten-Leur (Noord-Brabant) · 30 uur · Zzp of loondienst<br>Start: 21 december 2026<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider die de verduurzaming en de toekomstbestendige ontwikkeling van bedrijventerrein Vosdonk in Etten-Leur naar concrete uitvoering brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-verduurzaming-en-toekomst-bedrijventerrein-vosdonk-gemeente-etten-leur/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Projectleider verduurzaming en toekomst bedrijventerrein Vosdonk</zet:titel><zet:organisatie>Gemeente Etten-Leur</zet:organisatie><zet:locatie>Etten-Leur (Noord-Brabant)</zet:locatie><zet:uren>30</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>21 december 2026</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Projectleider die de verduurzaming en de toekomstbestendige ontwikkeling van bedrijventerrein Vosdonk in Etten-Leur naar concrete uitvoering brengt.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling,verduurzaming</zet:vakgebieden>
     </item>
     <item>
       <title>Senior procesmanager campusontwikkeling bij Universiteit Utrecht</title>
       <link>https://dejuistezet.nl/opdrachten/senior-procesmanager-campusontwikkeling-universiteit-utrecht/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-procesmanager-campusontwikkeling-universiteit-utrecht/</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Gebieds- en projectontwikkeling</category><category>Vastgoedjuridisch en contracten</category>
+      <category>Projectleiding en projectmanagement</category><category>Gebiedsontwikkeling</category>
       <description><![CDATA[<p><strong>Universiteit Utrecht</strong><br>Utrecht (Utrecht) · 32 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Senior procesmanager die de ontwikkelstrategie en de nota van uitgangspunten voor de gebiedsontwikkeling van het Utrecht Science Park tot vaststelling brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-procesmanager-campusontwikkeling-universiteit-utrecht/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior procesmanager campusontwikkeling</zet:titel><zet:organisatie>Universiteit Utrecht</zet:organisatie><zet:locatie>Utrecht (Utrecht)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Senior procesmanager die de ontwikkelstrategie en de nota van uitgangspunten voor de gebiedsontwikkeling van het Utrecht Science Park tot vaststelling brengt.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling,juridisch</zet:vakgebieden>
+      <zet:titel>Senior procesmanager campusontwikkeling</zet:titel><zet:organisatie>Universiteit Utrecht</zet:organisatie><zet:locatie>Utrecht (Utrecht)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Senior procesmanager die de ontwikkelstrategie en de nota van uitgangspunten voor de gebiedsontwikkeling van het Utrecht Science Park tot vaststelling brengt.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling</zet:vakgebieden>
     </item>
     <item>
       <title>Teammanager ruimtelijke ontwikkeling bij Gemeente Venray</title>
       <link>https://dejuistezet.nl/opdrachten/teammanager-ruimtelijke-ontwikkeling-gemeente-venray/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/teammanager-ruimtelijke-ontwikkeling-gemeente-venray/</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Gebieds- en projectontwikkeling</category>
+      <category>Gebiedsontwikkeling</category><category>Ruimtelijke ordening en planologie</category>
       <description><![CDATA[<p><strong>Gemeente Venray</strong><br>Venray (Limburg) · 36 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 7 december 2026</p><p>Tijdelijk tweede teammanager die een subteam van circa 30 collega&#x27;s in de ruimtelijke ontwikkeling van Venray aanstuurt en coacht.</p><p><a href="https://dejuistezet.nl/opdrachten/teammanager-ruimtelijke-ontwikkeling-gemeente-venray/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Teammanager ruimtelijke ontwikkeling</zet:titel><zet:organisatie>Gemeente Venray</zet:organisatie><zet:locatie>Venray (Limburg)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Tijdelijk tweede teammanager die een subteam van circa 30 collega&#x27;s in de ruimtelijke ontwikkeling van Venray aanstuurt en coacht.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Adviseur ruimtelijke ordening bij Gemeente Harlingen</title>
-      <link>https://dejuistezet.nl/opdrachten/adviseur-ruimtelijke-ordening-gemeente-harlingen/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/adviseur-ruimtelijke-ordening-gemeente-harlingen/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Gebieds- en projectontwikkeling</category>
-      <description><![CDATA[<p><strong>Gemeente Harlingen</strong><br>Harlingen (Friesland) · 28 tot 32 uur · Zzp of loondienst<br>Start: 1 maart 2027<br>Reageer uiterlijk 30 december 2026</p><p>Adviseur ruimtelijke ordening die in Harlingen initiatieven beoordeelt, procedures begeleidt en meeschrijft aan het omgevingsplan.</p><p><a href="https://dejuistezet.nl/opdrachten/adviseur-ruimtelijke-ordening-gemeente-harlingen/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Adviseur ruimtelijke ordening</zet:titel><zet:organisatie>Gemeente Harlingen</zet:organisatie><zet:locatie>Harlingen (Friesland)</zet:locatie><zet:uren>28 tot 32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 maart 2027</zet:start><zet:sluit>2026-12-30</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Adviseur ruimtelijke ordening die in Harlingen initiatieven beoordeelt, procedures begeleidt en meeschrijft aan het omgevingsplan.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling</zet:vakgebieden>
+      <zet:titel>Teammanager ruimtelijke ontwikkeling</zet:titel><zet:organisatie>Gemeente Venray</zet:organisatie><zet:locatie>Venray (Limburg)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Tijdelijk tweede teammanager die een subteam van circa 30 collega&#x27;s in de ruimtelijke ontwikkeling van Venray aanstuurt en coacht.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling,ruimtelijke-ordening</zet:vakgebieden>
     </item>
     <item>
       <title>Projectleider binnenstedelijke woningbouw (2 posities) bij Gemeente Eemsdelta</title>
       <link>https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category><category>Wonen, woningbouw en beleid</category>
+      <category>Projectleiding en projectmanagement</category><category>Gebiedsontwikkeling</category><category>Woningbouwregie en versnelling</category>
       <description><![CDATA[<p><strong>Gemeente Eemsdelta</strong><br>Delfzijl (Groningen) · 24 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider binnenstedelijke woningbouw (2 posities)</zet:titel><zet:organisatie>Gemeente Eemsdelta</zet:organisatie><zet:locatie>Delfzijl (Groningen)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,wonen</zet:vakgebieden>
+      <zet:titel>Projectleider binnenstedelijke woningbouw (2 posities)</zet:titel><zet:organisatie>Gemeente Eemsdelta</zet:organisatie><zet:locatie>Delfzijl (Groningen)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,woningbouw</zet:vakgebieden>
     </item>
     <item>
       <title>Projectleider gebiedsontwikkeling werken en wonen bij Gemeente Oost Gelre</title>
       <link>https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category><category>Wonen, woningbouw en beleid</category>
+      <category>Gebiedsontwikkeling</category>
       <description><![CDATA[<p><strong>Gemeente Oost Gelre</strong><br>Lichtenvoorde (Gelderland) · 36 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider gebiedsontwikkeling werken en wonen</zet:titel><zet:organisatie>Gemeente Oost Gelre</zet:organisatie><zet:locatie>Lichtenvoorde (Gelderland)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Stedenbouwkundig ontwerper Waterlandkwartier bij Gemeente Purmerend</title>
-      <link>https://dejuistezet.nl/opdrachten/stedenbouwkundig-ontwerper-waterlandkwartier-gemeente-purmerend/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/stedenbouwkundig-ontwerper-waterlandkwartier-gemeente-purmerend/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category>
-      <description><![CDATA[<p><strong>Gemeente Purmerend</strong><br>Purmerend (Noord-Holland), hybride · 16 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 8 december 2026</p><p>Stedenbouwkundig ontwerper die voor de gebiedsontwikkeling Waterlandkwartier vier clusterpaspoorten met volumestudies oplevert.</p><p><a href="https://dejuistezet.nl/opdrachten/stedenbouwkundig-ontwerper-waterlandkwartier-gemeente-purmerend/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Stedenbouwkundig ontwerper Waterlandkwartier</zet:titel><zet:organisatie>Gemeente Purmerend</zet:organisatie><zet:locatie>Purmerend (Noord-Holland), hybride</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-08</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Stedenbouwkundig ontwerper die voor de gebiedsontwikkeling Waterlandkwartier vier clusterpaspoorten met volumestudies oplevert.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling</zet:vakgebieden>
+      <zet:titel>Projectleider gebiedsontwikkeling werken en wonen</zet:titel><zet:organisatie>Gemeente Oost Gelre</zet:organisatie><zet:locatie>Lichtenvoorde (Gelderland)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling</zet:vakgebieden>
     </item>
   </channel>
 </rss>

@@ -536,6 +536,9 @@ body.menu-open{overflow:hidden}
 /* opdracht-alert: foutmarkering van het MailerLite-script */
 .ml-error input,.ml-error select{border-color:var(--coral-ui)!important}
 .checks.ml-error{outline:2px solid rgba(214,54,46,.35);outline-offset:8px;border-radius:8px}
+.checks-groepen{display:grid;gap:16px}
+.check-groep .check-kop{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-60)}
+.checks-groepen.ml-error{outline:2px solid rgba(214,54,46,.35);outline-offset:8px;border-radius:8px}
 .row-success.form-card p{margin:0 0 12px;line-height:1.55}
 
 /* ============ MULTI-PAGE AANVULLINGEN ============ */

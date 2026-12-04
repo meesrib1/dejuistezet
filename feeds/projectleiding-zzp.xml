@@ -1,126 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:zet="https://dejuistezet.nl/feeds/ns">
   <channel>
-    <title>ZET: Projectleiding bouw en vastgoed (zzp)</title>
+    <title>ZET: Projectleiding en projectmanagement (zzp)</title>
     <link>https://dejuistezet.nl/opdrachten/</link>
     <atom:link href="https://dejuistezet.nl/feeds/projectleiding-zzp.xml" rel="self" type="application/rss+xml"/>
-    <description>Nieuwe zzp-opdrachten in projectleiding bouw en vastgoed.</description>
+    <description>Nieuwe zzp-opdrachten in projectleiding en projectmanagement.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:35:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:17:02 +0000</lastBuildDate>
     <item>
-      <title>Senior toezichthouder kabels en leidingen bij Gemeente Purmerend</title>
-      <link>https://dejuistezet.nl/opdrachten/senior-toezichthouder-kabels-en-leidingen-gemeente-purmerend/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-toezichthouder-kabels-en-leidingen-gemeente-purmerend/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category>
-      <description><![CDATA[<p><strong>Gemeente Purmerend</strong><br>Purmerend (Noord-Holland) · 36 uur · Zzp of loondienst<br>Start: Zo snel mogelijk<br>Reageer uiterlijk 16 december 2026</p><p>Senior toezichthouder ondergrondse infrastructuur in Purmerend: toezicht op complexe kabel- en leidingwerken en coaching van een junior collega.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-toezichthouder-kabels-en-leidingen-gemeente-purmerend/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior toezichthouder kabels en leidingen</zet:titel><zet:organisatie>Gemeente Purmerend</zet:organisatie><zet:locatie>Purmerend (Noord-Holland)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>Zo snel mogelijk</zet:start><zet:sluit>2026-12-16</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Senior toezichthouder ondergrondse infrastructuur in Purmerend: toezicht op complexe kabel- en leidingwerken en coaching van een junior collega.</zet:samenvatting><zet:vakgebieden>projectleiding</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider uitbreiding bedrijventerrein Oudeschild bij Gemeente Texel</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-uitbreiding-bedrijventerrein-oudeschild-gemeente-texel/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-uitbreiding-bedrijventerrein-oudeschild-gemeente-texel/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category>
-      <description><![CDATA[<p><strong>Gemeente Texel</strong><br>Den Burg (Noord-Holland) · 12 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 14 december 2026</p><p>Projectleider voor de uitbreiding van bedrijventerrein Oudeschild op Texel: grondexploitatie, kavelverkoop, ruimtelijke procedures en bouwrijp maken.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-uitbreiding-bedrijventerrein-oudeschild-gemeente-texel/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider uitbreiding bedrijventerrein Oudeschild</zet:titel><zet:organisatie>Gemeente Texel</zet:organisatie><zet:locatie>Den Burg (Noord-Holland)</zet:locatie><zet:uren>12</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-14</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Projectleider voor de uitbreiding van bedrijventerrein Oudeschild op Texel: grondexploitatie, kavelverkoop, ruimtelijke procedures en bouwrijp maken.</zet:samenvatting><zet:vakgebieden>projectleiding</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider civiel herinrichting wijk en buitenruimte stadhuis bij Gemeente Oosterhout</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-civiel-herinrichting-wijk-en-buitenruimte-stadhuis-gemeente-oosterhout/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-civiel-herinrichting-wijk-en-buitenruimte-stadhuis-gemeente-oosterhout/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Openbare ruimte en civiele techniek bij gemeenten</category>
-      <description><![CDATA[<p><strong>Gemeente Oosterhout</strong><br>Oosterhout (Noord-Brabant), hybride · 16 tot 24 uur · Zzp of loondienst<br>Start: 5 januari 2027<br>Reageer uiterlijk 11 december 2026</p><p>Projectleider civiel voor Oosterhout: herinrichting van een woonwijk en de buitenruimte van het nieuwe stadhuis uitwerken tot definitief ontwerp.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-civiel-herinrichting-wijk-en-buitenruimte-stadhuis-gemeente-oosterhout/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider civiel herinrichting wijk en buitenruimte stadhuis</zet:titel><zet:organisatie>Gemeente Oosterhout</zet:organisatie><zet:locatie>Oosterhout (Noord-Brabant), hybride</zet:locatie><zet:uren>16 tot 24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>5 januari 2027</zet:start><zet:sluit>2026-12-11</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Projectleider civiel voor Oosterhout: herinrichting van een woonwijk en de buitenruimte van het nieuwe stadhuis uitwerken tot definitief ontwerp.</zet:samenvatting><zet:vakgebieden>projectleiding,openbare-ruimte</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider verduurzaming en toekomst bedrijventerrein Vosdonk bij Gemeente Etten-Leur</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-verduurzaming-en-toekomst-bedrijventerrein-vosdonk-gemeente-etten-leur/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-verduurzaming-en-toekomst-bedrijventerrein-vosdonk-gemeente-etten-leur/</guid>
+      <title>Senior procesmanager campusontwikkeling bij Universiteit Utrecht</title>
+      <link>https://dejuistezet.nl/opdrachten/senior-procesmanager-campusontwikkeling-universiteit-utrecht/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-procesmanager-campusontwikkeling-universiteit-utrecht/</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category>
-      <description><![CDATA[<p><strong>Gemeente Etten-Leur</strong><br>Etten-Leur (Noord-Brabant) · 30 uur · Zzp of loondienst<br>Start: 21 december 2026<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider die de verduurzaming en de toekomstbestendige ontwikkeling van bedrijventerrein Vosdonk in Etten-Leur naar concrete uitvoering brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-verduurzaming-en-toekomst-bedrijventerrein-vosdonk-gemeente-etten-leur/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider verduurzaming en toekomst bedrijventerrein Vosdonk</zet:titel><zet:organisatie>Gemeente Etten-Leur</zet:organisatie><zet:locatie>Etten-Leur (Noord-Brabant)</zet:locatie><zet:uren>30</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>21 december 2026</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Projectleider die de verduurzaming en de toekomstbestendige ontwikkeling van bedrijventerrein Vosdonk in Etten-Leur naar concrete uitvoering brengt.</zet:samenvatting><zet:vakgebieden>projectleiding</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider civiele techniek openbare ruimte bij Gemeente Alphen aan den Rijn</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-civiele-techniek-openbare-ruimte-gemeente-alphen-aan-den-rijn/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-civiele-techniek-openbare-ruimte-gemeente-alphen-aan-den-rijn/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Openbare ruimte en civiele techniek bij gemeenten</category>
-      <description><![CDATA[<p><strong>Gemeente Alphen aan den Rijn</strong><br>Alphen aan den Rijn (Zuid-Holland) · 24 tot 32 uur · Zzp of loondienst<br>Start: 2 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Civieltechnisch projectleider voor reconstructies en een kadevervanging in de openbare ruimte van Alphen aan den Rijn.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-civiele-techniek-openbare-ruimte-gemeente-alphen-aan-den-rijn/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider civiele techniek openbare ruimte</zet:titel><zet:organisatie>Gemeente Alphen aan den Rijn</zet:organisatie><zet:locatie>Alphen aan den Rijn (Zuid-Holland)</zet:locatie><zet:uren>24 tot 32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>2 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Civieltechnisch projectleider voor reconstructies en een kadevervanging in de openbare ruimte van Alphen aan den Rijn.</zet:samenvatting><zet:vakgebieden>projectleiding,openbare-ruimte</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider afronding kanaalproject en civiele infrastructuur bij Gemeente Twenterand</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-afronding-kanaalproject-en-civiele-infrastructuur-gemeente-twenterand/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-afronding-kanaalproject-en-civiele-infrastructuur-gemeente-twenterand/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Openbare ruimte en civiele techniek bij gemeenten</category>
-      <description><![CDATA[<p><strong>Gemeente Twenterand</strong><br>Vriezenveen (Overijssel) · 16 uur · Zzp of loondienst<br>Start: 2 januari 2027<br>Reageer uiterlijk 3 december 2026</p><p>Projectleider die voor Twenterand de afronding van de schade- en gebiedsaanpak rond het kanaal Almelo-De Haandrik begeleidt en borgt.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-afronding-kanaalproject-en-civiele-infrastructuur-gemeente-twenterand/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider afronding kanaalproject en civiele infrastructuur</zet:titel><zet:organisatie>Gemeente Twenterand</zet:organisatie><zet:locatie>Vriezenveen (Overijssel)</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>2 januari 2027</zet:start><zet:sluit>2026-12-03</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Projectleider die voor Twenterand de afronding van de schade- en gebiedsaanpak rond het kanaal Almelo-De Haandrik begeleidt en borgt.</zet:samenvatting><zet:vakgebieden>projectleiding,openbare-ruimte</zet:vakgebieden>
+      <category>Projectleiding en projectmanagement</category><category>Gebiedsontwikkeling</category>
+      <description><![CDATA[<p><strong>Universiteit Utrecht</strong><br>Utrecht (Utrecht) · 32 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Senior procesmanager die de ontwikkelstrategie en de nota van uitgangspunten voor de gebiedsontwikkeling van het Utrecht Science Park tot vaststelling brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-procesmanager-campusontwikkeling-universiteit-utrecht/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Senior procesmanager campusontwikkeling</zet:titel><zet:organisatie>Universiteit Utrecht</zet:organisatie><zet:locatie>Utrecht (Utrecht)</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Senior procesmanager die de ontwikkelstrategie en de nota van uitgangspunten voor de gebiedsontwikkeling van het Utrecht Science Park tot vaststelling brengt.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling</zet:vakgebieden>
     </item>
     <item>
       <title>Projectleider binnenstedelijke woningbouw (2 posities) bij Gemeente Eemsdelta</title>
       <link>https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category><category>Wonen, woningbouw en beleid</category>
+      <category>Projectleiding en projectmanagement</category><category>Gebiedsontwikkeling</category><category>Woningbouwregie en versnelling</category>
       <description><![CDATA[<p><strong>Gemeente Eemsdelta</strong><br>Delfzijl (Groningen) · 24 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-binnenstedelijke-woningbouw-2-posities-gemeente-eemsdelta/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider binnenstedelijke woningbouw (2 posities)</zet:titel><zet:organisatie>Gemeente Eemsdelta</zet:organisatie><zet:locatie>Delfzijl (Groningen)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider huisvesting aandachtsgroepen bij Groene Metropoolregio Arnhem-Nijmegen</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Groene Metropoolregio Arnhem-Nijmegen</strong><br>Regio Arnhem-Nijmegen (Gelderland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider huisvesting aandachtsgroepen</zet:titel><zet:organisatie>Groene Metropoolregio Arnhem-Nijmegen</zet:organisatie><zet:locatie>Regio Arnhem-Nijmegen (Gelderland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</zet:samenvatting><zet:vakgebieden>projectleiding,huisvesting</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Toezichthouder civiele techniek bij Gemeente Lansingerland</title>
-      <link>https://dejuistezet.nl/opdrachten/toezichthouder-civiele-techniek-gemeente-lansingerland/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/toezichthouder-civiele-techniek-gemeente-lansingerland/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Openbare ruimte en civiele techniek bij gemeenten</category>
-      <description><![CDATA[<p><strong>Gemeente Lansingerland</strong><br>Bergschenhoek (Zuid-Holland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 3 december 2026</p><p>Civieltechnisch toezichthouder voor projecten in Lansingerland, waaronder een fietsroute van 8 kilometer met bruggen en viaducten.</p><p><a href="https://dejuistezet.nl/opdrachten/toezichthouder-civiele-techniek-gemeente-lansingerland/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Toezichthouder civiele techniek</zet:titel><zet:organisatie>Gemeente Lansingerland</zet:organisatie><zet:locatie>Bergschenhoek (Zuid-Holland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-03</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Civieltechnisch toezichthouder voor projecten in Lansingerland, waaronder een fietsroute van 8 kilometer met bruggen en viaducten.</zet:samenvatting><zet:vakgebieden>projectleiding,openbare-ruimte</zet:vakgebieden>
+      <zet:titel>Projectleider binnenstedelijke woningbouw (2 posities)</zet:titel><zet:organisatie>Gemeente Eemsdelta</zet:organisatie><zet:locatie>Delfzijl (Groningen)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider voor woningbouwlocaties in Delfzijl, waar sloop en nieuwbouw na de aardbevingen op zo&#x27;n dertig plekken in de stad vorm krijgen.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,woningbouw</zet:vakgebieden>
     </item>
     <item>
       <title>Bouwkundig projectleider herbestemming en renovatie bij Gemeente Waalwijk</title>
       <link>https://dejuistezet.nl/opdrachten/bouwkundig-projectleider-herbestemming-en-renovatie-gemeente-waalwijk/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/bouwkundig-projectleider-herbestemming-en-renovatie-gemeente-waalwijk/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category>
+      <category>Projectleiding en projectmanagement</category>
       <description><![CDATA[<p><strong>Gemeente Waalwijk</strong><br>Waalwijk (Noord-Brabant) · 16 uur · Zzp of loondienst<br>Start: 1 februari 2027<br>Reageer uiterlijk 30 december 2026</p><p>Bouwkundig projectleider die in 2027 drie gemeentelijke bouwprojecten in Waalwijk leidt: herbestemming, renovatie en herstelwerk.</p><p><a href="https://dejuistezet.nl/opdrachten/bouwkundig-projectleider-herbestemming-en-renovatie-gemeente-waalwijk/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Bouwkundig projectleider herbestemming en renovatie</zet:titel><zet:organisatie>Gemeente Waalwijk</zet:organisatie><zet:locatie>Waalwijk (Noord-Brabant)</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 februari 2027</zet:start><zet:sluit>2026-12-30</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Bouwkundig projectleider die in 2027 drie gemeentelijke bouwprojecten in Waalwijk leidt: herbestemming, renovatie en herstelwerk.</zet:samenvatting><zet:vakgebieden>projectleiding</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider gebiedsontwikkeling werken en wonen bij Gemeente Oost Gelre</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Oost Gelre</strong><br>Lichtenvoorde (Gelderland) · 36 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-gebiedsontwikkeling-werken-en-wonen-gemeente-oost-gelre/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider gebiedsontwikkeling werken en wonen</zet:titel><zet:organisatie>Gemeente Oost Gelre</zet:organisatie><zet:locatie>Lichtenvoorde (Gelderland)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Projectleider die voor Oost Gelre visies maakt voor uitbreidingslocaties voor werken en wonen en woningbouwprojecten aanstuurt.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling,wonen</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider aardgasvrij en energie bij Gemeente Purmerend</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-aardgasvrij-en-energie-gemeente-purmerend/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-aardgasvrij-en-energie-gemeente-purmerend/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Technisch beheer en onderhoud</category>
-      <description><![CDATA[<p><strong>Gemeente Purmerend</strong><br>Purmerend (Noord-Holland) · 16 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Projectleider die in Purmerend projecten leidt om bestaande woningen en gebouwen aardgasvrij en duurzamer te maken.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-aardgasvrij-en-energie-gemeente-purmerend/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider aardgasvrij en energie</zet:titel><zet:organisatie>Gemeente Purmerend</zet:organisatie><zet:locatie>Purmerend (Noord-Holland)</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Projectleider die in Purmerend projecten leidt om bestaande woningen en gebouwen aardgasvrij en duurzamer te maken.</zet:samenvatting><zet:vakgebieden>projectleiding,technisch</zet:vakgebieden>
     </item>
     <item>
       <title>Projectleider boerderijenprogramma bij Gemeente Oldambt</title>
       <link>https://dejuistezet.nl/opdrachten/projectleider-boerderijenprogramma-gemeente-oldambt/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-boerderijenprogramma-gemeente-oldambt/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category>
+      <category>Projectleiding en projectmanagement</category>
       <description><![CDATA[<p><strong>Gemeente Oldambt</strong><br>Winschoten (Groningen) · 36 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Projectleider die in Oldambt het programma voor behoud, restauratie en herbestemming van karakteristieke boerderijen uitvoert.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-boerderijenprogramma-gemeente-oldambt/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Projectleider boerderijenprogramma</zet:titel><zet:organisatie>Gemeente Oldambt</zet:organisatie><zet:locatie>Winschoten (Groningen)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Projectleider die in Oldambt het programma voor behoud, restauratie en herbestemming van karakteristieke boerderijen uitvoert.</zet:samenvatting><zet:vakgebieden>projectleiding</zet:vakgebieden>
     </item>
@@ -129,27 +48,18 @@
       <link>https://dejuistezet.nl/opdrachten/senior-projectleider-verduurzaming-maatschappelijk-vastgoed-provincie-gelderland/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-projectleider-verduurzaming-maatschappelijk-vastgoed-provincie-gelderland/</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Asset- en portefeuillemanagement</category>
+      <category>Projectleiding en projectmanagement</category><category>Maatschappelijk vastgoed</category><category>Verduurzaming vastgoed</category>
       <description><![CDATA[<p><strong>Provincie Gelderland</strong><br>Arnhem (Gelderland), hybride · 16 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Projectleider die het Gelderse ontzorgingsprogramma voor verduurzaming van klein maatschappelijk vastgoed afrondt en overdraagt.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-projectleider-verduurzaming-maatschappelijk-vastgoed-provincie-gelderland/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior projectleider verduurzaming maatschappelijk vastgoed</zet:titel><zet:organisatie>Provincie Gelderland</zet:organisatie><zet:locatie>Arnhem (Gelderland), hybride</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Projectleider die het Gelderse ontzorgingsprogramma voor verduurzaming van klein maatschappelijk vastgoed afrondt en overdraagt.</zet:samenvatting><zet:vakgebieden>projectleiding,asset</zet:vakgebieden>
+      <zet:titel>Senior projectleider verduurzaming maatschappelijk vastgoed</zet:titel><zet:organisatie>Provincie Gelderland</zet:organisatie><zet:locatie>Arnhem (Gelderland), hybride</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Projectleider die het Gelderse ontzorgingsprogramma voor verduurzaming van klein maatschappelijk vastgoed afrondt en overdraagt.</zet:samenvatting><zet:vakgebieden>projectleiding,maatschappelijk-vastgoed,verduurzaming</zet:vakgebieden>
     </item>
     <item>
-      <title>Stedenbouwkundig ontwerper Waterlandkwartier bij Gemeente Purmerend</title>
-      <link>https://dejuistezet.nl/opdrachten/stedenbouwkundig-ontwerper-waterlandkwartier-gemeente-purmerend/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/stedenbouwkundig-ontwerper-waterlandkwartier-gemeente-purmerend/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Gebieds- en projectontwikkeling</category>
-      <description><![CDATA[<p><strong>Gemeente Purmerend</strong><br>Purmerend (Noord-Holland), hybride · 16 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 8 december 2026</p><p>Stedenbouwkundig ontwerper die voor de gebiedsontwikkeling Waterlandkwartier vier clusterpaspoorten met volumestudies oplevert.</p><p><a href="https://dejuistezet.nl/opdrachten/stedenbouwkundig-ontwerper-waterlandkwartier-gemeente-purmerend/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Stedenbouwkundig ontwerper Waterlandkwartier</zet:titel><zet:organisatie>Gemeente Purmerend</zet:organisatie><zet:locatie>Purmerend (Noord-Holland), hybride</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-08</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Stedenbouwkundig ontwerper die voor de gebiedsontwikkeling Waterlandkwartier vier clusterpaspoorten met volumestudies oplevert.</zet:samenvatting><zet:vakgebieden>projectleiding,gebiedsontwikkeling</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider civiele reconstructieprojecten bij Gemeente Waalwijk</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-civiele-reconstructieprojecten-gemeente-waalwijk/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-civiele-reconstructieprojecten-gemeente-waalwijk/</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Openbare ruimte en civiele techniek bij gemeenten</category>
-      <description><![CDATA[<p><strong>Gemeente Waalwijk</strong><br>Waalwijk (Noord-Brabant) · 6 tot 12 uur · Zzp of loondienst<br>Start: 4 januari 2027<br>Reageer uiterlijk 3 december 2026</p><p>Leid in deeltijd twee integrale reconstructies in Waspik en Sprang-Capelle, van schetsontwerp tot aanbesteding en start uitvoering.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-civiele-reconstructieprojecten-gemeente-waalwijk/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider civiele reconstructieprojecten</zet:titel><zet:organisatie>Gemeente Waalwijk</zet:organisatie><zet:locatie>Waalwijk (Noord-Brabant)</zet:locatie><zet:uren>6 tot 12</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-03</zet:sluit><zet:datum>2026-11-11</zet:datum><zet:samenvatting>Leid in deeltijd twee integrale reconstructies in Waspik en Sprang-Capelle, van schetsontwerp tot aanbesteding en start uitvoering.</zet:samenvatting><zet:vakgebieden>projectleiding,openbare-ruimte</zet:vakgebieden>
+      <title>Ontwerpmanager parkeergarage en woningbouw Morspoortterrein bij Gemeente Leiden</title>
+      <link>https://dejuistezet.nl/opdrachten/ontwerpmanager-parkeergarage-en-woningbouw-morspoortterrein-gemeente-leiden/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/ontwerpmanager-parkeergarage-en-woningbouw-morspoortterrein-gemeente-leiden/</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
+      <category>Projectleiding en projectmanagement</category><category>Woningbouwregie en versnelling</category>
+      <description><![CDATA[<p><strong>Gemeente Leiden</strong><br>Leiden (Zuid-Holland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 14 december 2026</p><p>Ontwerpmanager die in Leiden de ondergrondse parkeergarage en de woningbouw op het Morspoortterrein naar aanbesteding en contract brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/ontwerpmanager-parkeergarage-en-woningbouw-morspoortterrein-gemeente-leiden/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Ontwerpmanager parkeergarage en woningbouw Morspoortterrein</zet:titel><zet:organisatie>Gemeente Leiden</zet:organisatie><zet:locatie>Leiden (Zuid-Holland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-14</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Ontwerpmanager die in Leiden de ondergrondse parkeergarage en de woningbouw op het Morspoortterrein naar aanbesteding en contract brengt.</zet:samenvatting><zet:vakgebieden>projectleiding,woningbouw</zet:vakgebieden>
     </item>
   </channel>
 </rss>

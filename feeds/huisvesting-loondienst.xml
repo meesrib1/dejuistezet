@@ -1,83 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:zet="https://dejuistezet.nl/feeds/ns">
   <channel>
-    <title>ZET: Huisvesting en facilitair (loondienst)</title>
+    <title>ZET: Huisvesting (loondienst)</title>
     <link>https://dejuistezet.nl/opdrachten/</link>
     <atom:link href="https://dejuistezet.nl/feeds/huisvesting-loondienst.xml" rel="self" type="application/rss+xml"/>
-    <description>Nieuwe opdrachten in loondienst in huisvesting en facilitair.</description>
+    <description>Nieuwe opdrachten in loondienst in huisvesting.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:35:32 +0000</lastBuildDate>
-    <item>
-      <title>Beleidsadviseur wonen en huisvesting arbeidsmigranten bij Gemeente Culemborg</title>
-      <link>https://dejuistezet.nl/opdrachten/beleidsadviseur-wonen-en-huisvesting-arbeidsmigranten-gemeente-culemborg/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/beleidsadviseur-wonen-en-huisvesting-arbeidsmigranten-gemeente-culemborg/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Culemborg</strong><br>Culemborg (Gelderland), hybride · 28 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Beleidsadviseur wonen voor Culemborg: woonbeleid, prestatieafspraken, huisvesting van arbeidsmigranten en de uitvoeringsagenda wonen.</p><p><a href="https://dejuistezet.nl/opdrachten/beleidsadviseur-wonen-en-huisvesting-arbeidsmigranten-gemeente-culemborg/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Beleidsadviseur wonen en huisvesting arbeidsmigranten</zet:titel><zet:organisatie>Gemeente Culemborg</zet:organisatie><zet:locatie>Culemborg (Gelderland), hybride</zet:locatie><zet:uren>28</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Beleidsadviseur wonen voor Culemborg: woonbeleid, prestatieafspraken, huisvesting van arbeidsmigranten en de uitvoeringsagenda wonen.</zet:samenvatting><zet:vakgebieden>huisvesting,wonen</zet:vakgebieden>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 08:17:02 +0000</lastBuildDate>
     <item>
       <title>Beleidsadviseur onderwijshuisvesting bij Gemeente Vijfheerenlanden</title>
       <link>https://dejuistezet.nl/opdrachten/beleidsadviseur-onderwijshuisvesting-gemeente-vijfheerenlanden/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/beleidsadviseur-onderwijshuisvesting-gemeente-vijfheerenlanden/</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category><category>Wonen, woningbouw en beleid</category>
+      <category>Maatschappelijk vastgoed</category><category>Huisvesting</category>
       <description><![CDATA[<p><strong>Gemeente Vijfheerenlanden</strong><br>Vianen (Utrecht) · 16 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 8 december 2026</p><p>Twee beleidsadviseurs onderwijshuisvesting voor Vijfheerenlanden, elk 16 uur: huisvestingsplan, kredietaanvragen en renovatie en uitbreiding van scholen.</p><p><a href="https://dejuistezet.nl/opdrachten/beleidsadviseur-onderwijshuisvesting-gemeente-vijfheerenlanden/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Beleidsadviseur onderwijshuisvesting</zet:titel><zet:organisatie>Gemeente Vijfheerenlanden</zet:organisatie><zet:locatie>Vianen (Utrecht)</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-08</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Twee beleidsadviseurs onderwijshuisvesting voor Vijfheerenlanden, elk 16 uur: huisvestingsplan, kredietaanvragen en renovatie en uitbreiding van scholen.</zet:samenvatting><zet:vakgebieden>huisvesting,wonen</zet:vakgebieden>
+      <zet:titel>Beleidsadviseur onderwijshuisvesting</zet:titel><zet:organisatie>Gemeente Vijfheerenlanden</zet:organisatie><zet:locatie>Vianen (Utrecht)</zet:locatie><zet:uren>16</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-08</zet:sluit><zet:datum>2026-12-03</zet:datum><zet:samenvatting>Twee beleidsadviseurs onderwijshuisvesting voor Vijfheerenlanden, elk 16 uur: huisvestingsplan, kredietaanvragen en renovatie en uitbreiding van scholen.</zet:samenvatting><zet:vakgebieden>maatschappelijk-vastgoed,huisvesting</zet:vakgebieden>
     </item>
     <item>
-      <title>Senior projectleider accommodatienota bij Gemeente Zundert</title>
-      <link>https://dejuistezet.nl/opdrachten/senior-projectleider-accommodatienota-gemeente-zundert/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-projectleider-accommodatienota-gemeente-zundert/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Gemeente Zundert</strong><br>Zundert (Noord-Brabant) · 24 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 10 december 2026</p><p>Senior projectleider die in Zundert de nieuwe accommodatienota tot vaststelling door college en gemeenteraad brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-projectleider-accommodatienota-gemeente-zundert/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior projectleider accommodatienota</zet:titel><zet:organisatie>Gemeente Zundert</zet:organisatie><zet:locatie>Zundert (Noord-Brabant)</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-10</zet:sluit><zet:datum>2026-12-02</zet:datum><zet:samenvatting>Senior projectleider die in Zundert de nieuwe accommodatienota tot vaststelling door college en gemeenteraad brengt.</zet:samenvatting><zet:vakgebieden>projectleiding,huisvesting</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Adviseur maatschappelijke accommodaties en wijkvoorzieningen bij Gemeente Hengelo</title>
-      <link>https://dejuistezet.nl/opdrachten/adviseur-maatschappelijke-accommodaties-en-wijkvoorzieningen-gemeente-hengelo/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/adviseur-maatschappelijke-accommodaties-en-wijkvoorzieningen-gemeente-hengelo/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Gemeente Hengelo</strong><br>Hengelo (Overijssel), hybride · 36 uur · Zzp of loondienst<br>Start: 14 december 2026<br>Reageer uiterlijk 7 december 2026</p><p>Adviseur die in Hengelo afgebakende vraagstukken rond wijkcentra en maatschappelijke accommodaties tot een concreet, overdraagbaar resultaat brengt.</p><p><a href="https://dejuistezet.nl/opdrachten/adviseur-maatschappelijke-accommodaties-en-wijkvoorzieningen-gemeente-hengelo/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Adviseur maatschappelijke accommodaties en wijkvoorzieningen</zet:titel><zet:organisatie>Gemeente Hengelo</zet:organisatie><zet:locatie>Hengelo (Overijssel), hybride</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>14 december 2026</zet:start><zet:sluit>2026-12-07</zet:sluit><zet:datum>2026-12-02</zet:datum><zet:samenvatting>Adviseur die in Hengelo afgebakende vraagstukken rond wijkcentra en maatschappelijke accommodaties tot een concreet, overdraagbaar resultaat brengt.</zet:samenvatting><zet:vakgebieden>huisvesting</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Projectleider huisvesting aandachtsgroepen bij Groene Metropoolregio Arnhem-Nijmegen</title>
-      <link>https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Projectleiding bouw en vastgoed</category><category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Groene Metropoolregio Arnhem-Nijmegen</strong><br>Regio Arnhem-Nijmegen (Gelderland) · 20 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-huisvesting-aandachtsgroepen-groene-metropoolregio-arnhem-nijmegen/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Projectleider huisvesting aandachtsgroepen</zet:titel><zet:organisatie>Groene Metropoolregio Arnhem-Nijmegen</zet:organisatie><zet:locatie>Regio Arnhem-Nijmegen (Gelderland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-30</zet:datum><zet:samenvatting>Projectleider en aanjager die in de regio Arnhem-Nijmegen de afspraken over huisvesting van aandachtsgroepen met gemeenten en corporaties uitvoert.</zet:samenvatting><zet:vakgebieden>projectleiding,huisvesting</zet:vakgebieden>
+      <title>Projectleider opvang Oekraïne en procesregisseur asielzoekerscentrum bij Gemeente Barneveld</title>
+      <link>https://dejuistezet.nl/opdrachten/projectleider-opvang-oekraine-en-procesregisseur-asielzoekerscentrum-gemeente-barneveld/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-opvang-oekraine-en-procesregisseur-asielzoekerscentrum-gemeente-barneveld/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Huisvesting</category>
+      <description><![CDATA[<p><strong>Gemeente Barneveld</strong><br>Barneveld (Gelderland), hybride · 24 tot 28 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Senior projectleider voor de opvang van Oekraïense ontheemden en procesregisseur voor de komst van een asielzoekerscentrum in Barneveld.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-opvang-oekraine-en-procesregisseur-asielzoekerscentrum-gemeente-barneveld/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Projectleider opvang Oekraïne en procesregisseur asielzoekerscentrum</zet:titel><zet:organisatie>Gemeente Barneveld</zet:organisatie><zet:locatie>Barneveld (Gelderland), hybride</zet:locatie><zet:uren>24 tot 28</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-12-01</zet:datum><zet:samenvatting>Senior projectleider voor de opvang van Oekraïense ontheemden en procesregisseur voor de komst van een asielzoekerscentrum in Barneveld.</zet:samenvatting><zet:vakgebieden>huisvesting</zet:vakgebieden>
     </item>
     <item>
       <title>Installatietechnisch adviseur huisvesting bij Universiteit van Amsterdam</title>
       <link>https://dejuistezet.nl/opdrachten/installatietechnisch-adviseur-huisvesting-universiteit-van-amsterdam/</link>
       <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/installatietechnisch-adviseur-huisvesting-universiteit-van-amsterdam/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Technisch beheer en onderhoud</category><category>Huisvesting en facilitair</category>
+      <category>Installatietechniek</category><category>Huisvesting</category>
       <description><![CDATA[<p><strong>Universiteit van Amsterdam</strong><br>Amsterdam (Noord-Holland), hybride · 32 uur · Zzp of loondienst<br>Start: 1 januari 2027<br>Reageer uiterlijk 9 december 2026</p><p>Senior adviseur installatietechniek die de afdeling Huisvesting adviseert over groot onderhoud en renovaties en zelf projecten aanstuurt.</p><p><a href="https://dejuistezet.nl/opdrachten/installatietechnisch-adviseur-huisvesting-universiteit-van-amsterdam/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Installatietechnisch adviseur huisvesting</zet:titel><zet:organisatie>Universiteit van Amsterdam</zet:organisatie><zet:locatie>Amsterdam (Noord-Holland), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Senior adviseur installatietechniek die de afdeling Huisvesting adviseert over groot onderhoud en renovaties en zelf projecten aanstuurt.</zet:samenvatting><zet:vakgebieden>technisch,huisvesting</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Coördinator beheer binnensportaccommodaties bij Gemeente Breda</title>
-      <link>https://dejuistezet.nl/opdrachten/coordinator-beheer-binnensportaccommodaties-gemeente-breda/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/coordinator-beheer-binnensportaccommodaties-gemeente-breda/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Huisvesting en facilitair</category>
-      <description><![CDATA[<p><strong>Gemeente Breda</strong><br>Breda (Noord-Brabant), hybride · 28 tot 36 uur · Loondienst (detachering)<br>Start: 4 januari 2027<br>Reageer uiterlijk 4 december 2026</p><p>Coördinator die in Breda het technisch beheer en de exploitatie van sporthallen en gymzalen op orde houdt en verbetert.</p><p><a href="https://dejuistezet.nl/opdrachten/coordinator-beheer-binnensportaccommodaties-gemeente-breda/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Coördinator beheer binnensportaccommodaties</zet:titel><zet:organisatie>Gemeente Breda</zet:organisatie><zet:locatie>Breda (Noord-Brabant), hybride</zet:locatie><zet:uren>28 tot 36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-04</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Coördinator die in Breda het technisch beheer en de exploitatie van sporthallen en gymzalen op orde houdt en verbetert.</zet:samenvatting><zet:vakgebieden>huisvesting</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Senior programmamanager maatschappelijk vastgoed en accommodaties bij Gemeente Lochem</title>
-      <link>https://dejuistezet.nl/opdrachten/senior-programmamanager-maatschappelijk-vastgoed-en-accommodaties-gemeente-lochem/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-programmamanager-maatschappelijk-vastgoed-en-accommodaties-gemeente-lochem/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Asset- en portefeuillemanagement</category><category>Huisvesting en facilitair</category><category>Wonen, woningbouw en beleid</category>
-      <description><![CDATA[<p><strong>Gemeente Lochem</strong><br>Lochem (Gelderland), hybride · 24 uur · Loondienst (detachering)<br>Start: 4 december 2026<br>Reageer uiterlijk 3 december 2026</p><p>Senior programmamanager die in Lochem als gedelegeerd opdrachtgever lopende projecten rond maatschappelijk vastgoed en accommodaties op koers houdt.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-programmamanager-maatschappelijk-vastgoed-en-accommodaties-gemeente-lochem/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior programmamanager maatschappelijk vastgoed en accommodaties</zet:titel><zet:organisatie>Gemeente Lochem</zet:organisatie><zet:locatie>Lochem (Gelderland), hybride</zet:locatie><zet:uren>24</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>4 december 2026</zet:start><zet:sluit>2026-12-03</zet:sluit><zet:datum>2026-11-25</zet:datum><zet:samenvatting>Senior programmamanager die in Lochem als gedelegeerd opdrachtgever lopende projecten rond maatschappelijk vastgoed en accommodaties op koers houdt.</zet:samenvatting><zet:vakgebieden>asset,huisvesting,wonen</zet:vakgebieden>
+      <zet:titel>Installatietechnisch adviseur huisvesting</zet:titel><zet:organisatie>Universiteit van Amsterdam</zet:organisatie><zet:locatie>Amsterdam (Noord-Holland), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-09</zet:sluit><zet:datum>2026-11-27</zet:datum><zet:samenvatting>Senior adviseur installatietechniek die de afdeling Huisvesting adviseert over groot onderhoud en renovaties en zelf projecten aanstuurt.</zet:samenvatting><zet:vakgebieden>installatie,huisvesting</zet:vakgebieden>
     </item>
   </channel>
 </rss>

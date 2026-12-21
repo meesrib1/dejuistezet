@@ -6,7 +6,7 @@
     <atom:link href="https://dejuistezet.nl/feeds/installatie-loondienst.xml" rel="self" type="application/rss+xml"/>
     <description>Nieuwe opdrachten in loondienst in installatietechniek.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:34:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:45:49 +0000</lastBuildDate>
     <item>
       <title>Toezichthouder technische installaties bij Gemeente Lelystad</title>
       <link>https://dejuistezet.nl/opdrachten/toezichthouder-technische-installaties-gemeente-lelystad/</link>
@@ -15,15 +15,6 @@
       <category>Directievoering en toezicht</category><category>Installatietechniek</category>
       <description><![CDATA[<p><strong>Gemeente Lelystad</strong><br>Lelystad (Flevoland) · 20 uur · Loondienst (detachering)<br>Start: 1 februari 2027<br>Reageer uiterlijk 4 januari 2027</p><p>Toezichthouder die in Lelystad de aanleg, vervanging en het onderhoud van elektrotechnische installaties in gemeentelijke projecten bewaakt.</p><p><a href="https://dejuistezet.nl/opdrachten/toezichthouder-technische-installaties-gemeente-lelystad/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Toezichthouder technische installaties</zet:titel><zet:organisatie>Gemeente Lelystad</zet:organisatie><zet:locatie>Lelystad (Flevoland)</zet:locatie><zet:uren>20</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 februari 2027</zet:start><zet:sluit>2027-01-04</zet:sluit><zet:datum>2026-12-14</zet:datum><zet:samenvatting>Toezichthouder die in Lelystad de aanleg, vervanging en het onderhoud van elektrotechnische installaties in gemeentelijke projecten bewaakt.</zet:samenvatting><zet:vakgebieden>toezicht,installatie</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Adviseur omgevingsvergunningen bouwprojecten bij Rijksvastgoedbedrijf</title>
-      <link>https://dejuistezet.nl/opdrachten/adviseur-omgevingsvergunningen-bouwprojecten-rijksvastgoedbedrijf/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/adviseur-omgevingsvergunningen-bouwprojecten-rijksvastgoedbedrijf/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Installatietechniek</category>
-      <description><![CDATA[<p><strong>Rijksvastgoedbedrijf</strong><br>Utrecht (Utrecht), hybride · 36 uur · Loondienst (detachering)<br>Start: 1 januari 2027<br>Reageer uiterlijk 18 december 2026</p><p>Adviseur die voor bouwprojecten van het Rijksvastgoedbedrijf de omgevingsvergunningen voor bouwen, slopen en brandveiligheid voorbereidt en regelt.</p><p><a href="https://dejuistezet.nl/opdrachten/adviseur-omgevingsvergunningen-bouwprojecten-rijksvastgoedbedrijf/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Adviseur omgevingsvergunningen bouwprojecten</zet:titel><zet:organisatie>Rijksvastgoedbedrijf</zet:organisatie><zet:locatie>Utrecht (Utrecht), hybride</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 januari 2027</zet:start><zet:sluit>2026-12-18</zet:sluit><zet:datum>2026-12-10</zet:datum><zet:samenvatting>Adviseur die voor bouwprojecten van het Rijksvastgoedbedrijf de omgevingsvergunningen voor bouwen, slopen en brandveiligheid voorbereidt en regelt.</zet:samenvatting><zet:vakgebieden>installatie</zet:vakgebieden>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,16 @@
     <atom:link href="https://dejuistezet.nl/feeds/energietransitie-loondienst.xml" rel="self" type="application/rss+xml"/>
     <description>Nieuwe opdrachten in loondienst in energietransitie en warmtetransitie.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:34:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:45:49 +0000</lastBuildDate>
+    <item>
+      <title>Projectleider warmtetransitie en energieloket bij Gemeente Helmond</title>
+      <link>https://dejuistezet.nl/opdrachten/projectleider-warmtetransitie-en-energieloket-gemeente-helmond/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/projectleider-warmtetransitie-en-energieloket-gemeente-helmond/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Energietransitie en warmtetransitie</category>
+      <description><![CDATA[<p><strong>Gemeente Helmond</strong><br>Helmond (Noord-Brabant) · 36 uur · Zzp of loondienst<br>Start: 18 januari 2027<br>Reageer uiterlijk 29 december 2026</p><p>Projectleider die in Helmond de warmtetransitie naar uitvoering brengt en het energieloket opnieuw organiseert.</p><p><a href="https://dejuistezet.nl/opdrachten/projectleider-warmtetransitie-en-energieloket-gemeente-helmond/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Projectleider warmtetransitie en energieloket</zet:titel><zet:organisatie>Gemeente Helmond</zet:organisatie><zet:locatie>Helmond (Noord-Brabant)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>18 januari 2027</zet:start><zet:sluit>2026-12-29</zet:sluit><zet:datum>2026-12-21</zet:datum><zet:samenvatting>Projectleider die in Helmond de warmtetransitie naar uitvoering brengt en het energieloket opnieuw organiseert.</zet:samenvatting><zet:vakgebieden>energietransitie</zet:vakgebieden>
+    </item>
     <item>
       <title>Projectleider warmtenet en WKO bij Gemeente Meppel</title>
       <link>https://dejuistezet.nl/opdrachten/projectleider-warmtenet-en-wko-gemeente-meppel/</link>
@@ -42,15 +51,6 @@
       <category>Energietransitie en warmtetransitie</category>
       <description><![CDATA[<p><strong>Gemeente Nijmegen</strong><br>Nijmegen (Gelderland), hybride · 4 uur · Zzp of loondienst<br>Start: 1 februari 2027<br>Reageer uiterlijk 5 januari 2027</p><p>Strategisch adviseur voor Nijmegen: advies over governance, publieke waarden en businesscases van collectieve warmtenetten, circa 4 uur per week.</p><p><a href="https://dejuistezet.nl/opdrachten/strategisch-adviseur-collectieve-warmtenetten-gemeente-nijmegen/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Strategisch adviseur collectieve warmtenetten</zet:titel><zet:organisatie>Gemeente Nijmegen</zet:organisatie><zet:locatie>Nijmegen (Gelderland), hybride</zet:locatie><zet:uren>4</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 februari 2027</zet:start><zet:sluit>2027-01-05</zet:sluit><zet:datum>2026-12-11</zet:datum><zet:samenvatting>Strategisch adviseur voor Nijmegen: advies over governance, publieke waarden en businesscases van collectieve warmtenetten, circa 4 uur per week.</zet:samenvatting><zet:vakgebieden>energietransitie</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Jurist warmtenetten en warmtebedrijf bij Gemeente Zwolle</title>
-      <link>https://dejuistezet.nl/opdrachten/jurist-warmtenetten-en-warmtebedrijf-gemeente-zwolle/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/jurist-warmtenetten-en-warmtebedrijf-gemeente-zwolle/</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
-      <category>Energietransitie en warmtetransitie</category><category>Vastgoedjuridisch</category>
-      <description><![CDATA[<p><strong>Gemeente Zwolle</strong><br>Zwolle (Overijssel), hybride · 32 uur · Loondienst (detachering)<br>Start: 4 januari 2027<br>Reageer uiterlijk 18 december 2026</p><p>Jurist voor het publieke warmtebedrijf in Zwolle: warmteprojecten juridisch begeleiden en overeenkomsten voor warmtenetten opstellen.</p><p><a href="https://dejuistezet.nl/opdrachten/jurist-warmtenetten-en-warmtebedrijf-gemeente-zwolle/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Jurist warmtenetten en warmtebedrijf</zet:titel><zet:organisatie>Gemeente Zwolle</zet:organisatie><zet:locatie>Zwolle (Overijssel), hybride</zet:locatie><zet:uren>32</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>4 januari 2027</zet:start><zet:sluit>2026-12-18</zet:sluit><zet:datum>2026-12-11</zet:datum><zet:samenvatting>Jurist voor het publieke warmtebedrijf in Zwolle: warmteprojecten juridisch begeleiden en overeenkomsten voor warmtenetten opstellen.</zet:samenvatting><zet:vakgebieden>energietransitie,juridisch</zet:vakgebieden>
     </item>
   </channel>
 </rss>

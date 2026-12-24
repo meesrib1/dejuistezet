@@ -6,6 +6,15 @@
     <atom:link href="https://dejuistezet.nl/feeds/contracten-zzp.xml" rel="self" type="application/rss+xml"/>
     <description>Nieuwe zzp-opdrachten in contractmanagement, inkoop en aanbesteding.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:37:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:51:39 +0000</lastBuildDate>
+    <item>
+      <title>Bouwcontractmanager spoor en baan bij GVB</title>
+      <link>https://dejuistezet.nl/opdrachten/bouwcontractmanager-spoor-en-baan-gvb/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/bouwcontractmanager-spoor-en-baan-gvb/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Contractmanagement, inkoop en aanbesteding</category>
+      <description><![CDATA[<p><strong>GVB</strong><br>Amsterdam (Noord-Holland) · 36 uur · Zzp of loondienst<br>Start: 12 januari 2027<br>Reageer uiterlijk 4 januari 2027</p><p>Bouwcontractmanager die voor GVB de bouwcontracten van een groot railproject in een tweefasen bouwteam bewaakt en het vak verder verankert.</p><p><a href="https://dejuistezet.nl/opdrachten/bouwcontractmanager-spoor-en-baan-gvb/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Bouwcontractmanager spoor en baan</zet:titel><zet:organisatie>GVB</zet:organisatie><zet:locatie>Amsterdam (Noord-Holland)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>12 januari 2027</zet:start><zet:sluit>2027-01-04</zet:sluit><zet:datum>2026-12-24</zet:datum><zet:samenvatting>Bouwcontractmanager die voor GVB de bouwcontracten van een groot railproject in een tweefasen bouwteam bewaakt en het vak verder verankert.</zet:samenvatting><zet:vakgebieden>contracten</zet:vakgebieden>
+    </item>
   </channel>
 </rss>

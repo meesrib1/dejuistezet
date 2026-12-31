@@ -6,7 +6,16 @@
     <atom:link href="https://dejuistezet.nl/feeds/contracten-loondienst.xml" rel="self" type="application/rss+xml"/>
     <description>Nieuwe opdrachten in loondienst in contractmanagement, inkoop en aanbesteding.</description>
     <language>nl-NL</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:49:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:27:43 +0000</lastBuildDate>
+    <item>
+      <title>Facilitair contractbeheerder gebouwinstallaties bij Gemeente Apeldoorn</title>
+      <link>https://dejuistezet.nl/opdrachten/facilitair-contractbeheerder-gebouwinstallaties-gemeente-apeldoorn/</link>
+      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/facilitair-contractbeheerder-gebouwinstallaties-gemeente-apeldoorn/</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Installatietechniek</category><category>Facilitair management</category><category>Contractmanagement, inkoop en aanbesteding</category>
+      <description><![CDATA[<p><strong>Gemeente Apeldoorn</strong><br>Apeldoorn (Gelderland) · 32 tot 36 uur · Zzp of loondienst<br>Start: 1 februari 2027<br>Reageer uiterlijk 8 januari 2027</p><p>Contractbeheerder die voor Apeldoorn de onderhoudscontracten van gebouwinstallaties beheert en de uitvoering door installateurs bewaakt.</p><p><a href="https://dejuistezet.nl/opdrachten/facilitair-contractbeheerder-gebouwinstallaties-gemeente-apeldoorn/">Bekijk de opdracht en reageer</a></p>]]></description>
+      <zet:titel>Facilitair contractbeheerder gebouwinstallaties</zet:titel><zet:organisatie>Gemeente Apeldoorn</zet:organisatie><zet:locatie>Apeldoorn (Gelderland)</zet:locatie><zet:uren>32 tot 36</zet:uren><zet:vorm>Zzp of loondienst</zet:vorm><zet:start>1 februari 2027</zet:start><zet:sluit>2027-01-08</zet:sluit><zet:datum>2026-12-31</zet:datum><zet:samenvatting>Contractbeheerder die voor Apeldoorn de onderhoudscontracten van gebouwinstallaties beheert en de uitvoering door installateurs bewaakt.</zet:samenvatting><zet:vakgebieden>installatie,facilitair,contracten</zet:vakgebieden>
+    </item>
     <item>
       <title>Bouwcontractmanager spoor en baan bij GVB</title>
       <link>https://dejuistezet.nl/opdrachten/bouwcontractmanager-spoor-en-baan-gvb/</link>
@@ -24,15 +33,6 @@
       <category>Asset- en portefeuillemanagement</category><category>Contractmanagement, inkoop en aanbesteding</category>
       <description><![CDATA[<p><strong>Gemeente Deventer</strong><br>Deventer (Overijssel) · 36 uur · Loondienst (detachering)<br>Start: 1 februari 2027<br>Reageer uiterlijk 31 december 2026</p><p>Contractmanager die voor gemeente Deventer de contracten voor beheer, onderhoud en projecten van circa 157 gebouwen op orde brengt en bewaakt.</p><p><a href="https://dejuistezet.nl/opdrachten/contractbeheerder-en-contractmanager-vastgoed-gemeente-deventer/">Bekijk de opdracht en reageer</a></p>]]></description>
       <zet:titel>Contractbeheerder en contractmanager vastgoed</zet:titel><zet:organisatie>Gemeente Deventer</zet:organisatie><zet:locatie>Deventer (Overijssel)</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>1 februari 2027</zet:start><zet:sluit>2026-12-31</zet:sluit><zet:datum>2026-12-24</zet:datum><zet:samenvatting>Contractmanager die voor gemeente Deventer de contracten voor beheer, onderhoud en projecten van circa 157 gebouwen op orde brengt en bewaakt.</zet:samenvatting><zet:vakgebieden>asset,contracten</zet:vakgebieden>
-    </item>
-    <item>
-      <title>Senior adviseur transformatie en erfpachtcontracten bij Gemeente Rotterdam</title>
-      <link>https://dejuistezet.nl/opdrachten/senior-adviseur-transformatie-en-erfpachtcontracten-gemeente-rotterdam/</link>
-      <guid isPermaLink="true">https://dejuistezet.nl/opdrachten/senior-adviseur-transformatie-en-erfpachtcontracten-gemeente-rotterdam/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0100</pubDate>
-      <category>Gebiedsontwikkeling</category><category>Grondzaken en planeconomie</category><category>Contractmanagement, inkoop en aanbesteding</category>
-      <description><![CDATA[<p><strong>Gemeente Rotterdam</strong><br>Rotterdam (Zuid-Holland), hybride · 36 uur · Loondienst (detachering)<br>Start: Zo snel mogelijk<br>Reageer uiterlijk 30 december 2026</p><p>Senior adviseur die in Rotterdam erfpacht- en grondcontracten inzet om woningbouw, transformatie en gebiedsontwikkeling mogelijk te maken.</p><p><a href="https://dejuistezet.nl/opdrachten/senior-adviseur-transformatie-en-erfpachtcontracten-gemeente-rotterdam/">Bekijk de opdracht en reageer</a></p>]]></description>
-      <zet:titel>Senior adviseur transformatie en erfpachtcontracten</zet:titel><zet:organisatie>Gemeente Rotterdam</zet:organisatie><zet:locatie>Rotterdam (Zuid-Holland), hybride</zet:locatie><zet:uren>36</zet:uren><zet:vorm>Loondienst (detachering)</zet:vorm><zet:start>Zo snel mogelijk</zet:start><zet:sluit>2026-12-30</zet:sluit><zet:datum>2026-11-26</zet:datum><zet:samenvatting>Senior adviseur die in Rotterdam erfpacht- en grondcontracten inzet om woningbouw, transformatie en gebiedsontwikkeling mogelijk te maken.</zet:samenvatting><zet:vakgebieden>gebiedsontwikkeling,grondzaken,contracten</zet:vakgebieden>
     </item>
   </channel>
 </rss>
